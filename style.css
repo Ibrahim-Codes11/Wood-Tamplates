@@ -1,0 +1,125 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    color: black;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header-top {
+    background-color: white;
+    height: 80px;
+    width: 100%;
+    padding: 0px 350px;
+    position: absolute;
+}
+
+.header-container {
+    /* background-color: orange; */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#head-logo h1 {
+    color: #bbbbbb;
+}
+
+.header-container i {
+    font-size: 2em;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.header-container i:hover {
+    color: #f05510;
+}
+
+/* hero-section started by html 5 */
+
+#hero-section {
+    /* background-color: red; */
+    height: 100vh;
+    width: 100%;
+    background-image: url("https://images01.nicepagecdn.com/c461c07a441a5d220e8feb1a/6f672c9c20425da59d97bb5a/1525.jpg");
+    background-size: cover;
+    padding: 0px 350px;
+}
+
+.web-hero-container {
+    /* background-color: yellow; */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.web-hero-content {
+    background-color: white;
+    height: 470px;
+    width: 500px;
+    padding: 50px 30px;
+    box-shadow: 2px 2px 20px rgba(192, 192, 192, 0.575);
+}
+
+.web-hero-content h1 {
+    font-size: 3em;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.web-hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+
+}
+
+.web-hero-content span p a {
+    font-weight: 600;
+}
+
+.web-hero-content button {
+    padding: 20px 60px;
+    border-radius: 50px;
+    border: none;
+    background-color: #f05510;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.web-hero-content button:hover {
+    background: black;
+}
+
+/* feathers items started =============================================================================================================== */
+
+#feathers-section {
+    /* background-color: yellow; */
+    height: 500px;
+    width: 100%;
+    padding: 0px 350px;
+}
+
+.feathers-container {
+    /* background-color: green; */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.feathers-card {
+    background-color: white;
+    height: 300px;
+    width: 300px;
+    box-shadow: 2px 2px 20px rgba(192, 192, 192, 0.575);
+    
+}
+
